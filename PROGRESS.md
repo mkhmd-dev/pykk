@@ -2,6 +2,15 @@
 
 ## Done
 
+- **Homepage unslop redesign** (30 Dec 2026): rebuilt root `index.html` (founder-requested)
+  with the `heydamir/unslop` workflow — warm British high-street palette (`#F7F4EE` / `#161513` /
+  restrained deep Brand Indigo `#3E2BB8`), `Fraunces` + `Instrument Sans` + `IBM Plex Mono`,
+  flat single-colour `Py` logo marks, embedded 68 KB WebP morning shopfront hero scene,
+  interactive `.pykk.uk` preview browser with clickable slots, trade-specific 2×2 concept
+  gallery (pre-selecting business type in `#contact`), Formspree endpoint preserved.
+  0 settled axe-core violations, 0 html-validate errors (excl. checkbox `name="need"`),
+  0 horizontal overflow across 360–1440 px; 202.8 KB total (down from 218 KB).
+
 - **P0 — Setup** (25 Sep 2026): `pykk` is now its own git repository, connected to
   GitHub (`Mukhammad-develop/pykk`). Folder layout created (`web/`, `sites/_templates/`,
   `scripts/`, `.github/workflows/`). `.gitignore`, `PROGRESS.md` and `DECISIONS.md`

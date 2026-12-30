@@ -2,6 +2,14 @@
 
 Short reasons for technical choices, newest first.
 
+- **Root `index.html` unslopped (warm British high-street direction, self-contained WebP).**
+  Refactored the live homepage following `heydamir/unslop`: removed purple-to-cyan gradients,
+  blobs, looping animations, spinning conic border, unDraw SVGs (~119 KB) and `Inter`, moving
+  to a warm stone/paper ramp (`#F7F4EE`) + espresso-ink dark bands (`#161513`), `Fraunces` +
+  `Instrument Sans` + `IBM Plex Mono`, and flat single-colour `#3E2BB8` / `#EFE9DE` redraws
+  of PYKK's genuine `Py` mark. The generated morning high-street hero photograph is encoded
+  as a 68 KB WebP data URI inside `index.html`, keeping `scripts/update.sh` unchanged while
+  lowering total HTML size from 218 KB to 202.8 KB.
 - **"Edit with AI" for surgical changes, rebuilds for big ones.** The founder
   types a change ("make the footer dark green"); `edit-website` loads the current
   files, applies it with the model, validates twice (raw + shipped), writes with
